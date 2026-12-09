@@ -1,5 +1,9 @@
 # SlopDetector AI — Professional Edition
 
+## 🖥️ Captura de tela
+
+![SlopDetector AI Professional](screenshots/inicio,jpg)
+
 Aplicativo local de análise exploratória de vídeos. Inclui análise individual e em lote, comparação com histórico, transcrição local, análise visual, comparação lexical, classificador visual opcional e relatórios HTML/PDF/JSON.
 
 ## Requisitos
