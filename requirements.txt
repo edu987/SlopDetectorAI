@@ -1,0 +1,17 @@
+# Windows / Python 3.12. PyAV is pinned to a release exposing av.open(metadata_errors=...),
+# used by Faster-Whisper; this addresses the reported TypeError.
+streamlit==1.41.1
+opencv-python==4.10.0.84
+Pillow==10.4.0
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==17.0.0
+scikit-learn==1.5.2
+faster-whisper==1.1.1
+av==12.3.0
+ctranslate2==4.5.0
+imageio-ffmpeg==0.5.1
+reportlab==4.2.5
+transformers==4.46.3
+torch==2.5.1
+sentence-transformers==3.3.1
